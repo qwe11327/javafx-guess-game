@@ -1,0 +1,9 @@
+.root{
+    -fx-background-color: #f4f8f2;
+    -fx-font-size: 15px;
+    -fx-font-family:"Microsoft JhengHei";
+}
+.game-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
